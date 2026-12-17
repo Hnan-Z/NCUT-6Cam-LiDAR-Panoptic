@@ -1,0 +1,8 @@
+# Core Python dependencies for Multimodal Data Acquisition Workstation
+# Tested on Windows 10/11 + Python 3.8+ (with Hikrobot MVS SDK installed at D:\MVS or C:\Program Files (x86)\MVS)
+numpy>=1.21
+opencv-python>=4.7
+PyQt5>=5.15
+pyserial>=3.5
+velodyne-decoder>=2.1
+pyinstaller>=6.0

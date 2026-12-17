@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+
+# PyInstaller build outputs
+build/
+dist/
+
+# Large raw/processed datasets & model weights (distribute via GitHub Releases)
+*.pcap
+*.avi
+*.mp4
+*.ply
+*.bin
+*.label
+*.pt
+*.zip
+*.tar.gz
+data/
+output/
+
+# Logs & IDE
+*.log
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
